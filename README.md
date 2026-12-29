@@ -2,7 +2,7 @@
 
 A [Claude Code](https://claude.com/claude-code) skill that learns how someone writes on LinkedIn, then checks new drafts against it.
 
-![voiceprint turns past posts into a voice guide and checks new drafts line by line](assets/preview.png)
+![voiceprint turns past posts into a voice guide and checks new drafts line by line](assets/banner.png)
 
 Give it someone's past posts and it will:
 
