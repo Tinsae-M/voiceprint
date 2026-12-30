@@ -1,0 +1,3 @@
+# Keep your own results and client data out of git
+/voice-guide.md
+.DS_Store

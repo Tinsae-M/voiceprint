@@ -77,4 +77,4 @@ Contractions are mixed. Short and personal posts use them ("I'm", "wasn't", "We'
 ## Notes
 
 - "bc" (15) and "Turns out" (6) appear once each, so they are single uses, not habits.
-- The sample has only 2 promotional posts (2, 6), both short. Promotion is not her main mode, so a promo draft needs the most care.
+- The sample has only 3 promotional posts (2, 6, 8). Promotion is not her main mode, so a promo draft needs the most care.

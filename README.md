@@ -29,12 +29,19 @@ The [`examples`](examples) folder runs voiceprint on 15 of my own LinkedIn posts
 ## Requirements
 
 - [Claude Code](https://claude.com/claude-code)
+- A Claude account with access to Claude Code, which may need a paid plan. The skill itself is free under the MIT licence.
 - At least 8 posts by the same person, pasted in or saved in a file
 
 ## Install
 
 ```bash
 git clone https://github.com/Tinsae-M/voiceprint.git ~/.claude/skills/voiceprint
+```
+
+Already installed? Get the latest version with:
+
+```bash
+cd ~/.claude/skills/voiceprint && git pull
 ```
 
 That's it. Restart Claude Code and `/voiceprint` is available as a slash command.
